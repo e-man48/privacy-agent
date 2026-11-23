@@ -366,20 +366,6 @@
    "description": "Alibaba's performant long context models for agentic and coding tasks."
   },
   {
-   "name": "gemma:2b",
-   "label": "gemma (2b)",
-   "size": "~1.3 GB",
-   "tier": "klein",
-   "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1"
-  },
-  {
-   "name": "gemma:7b",
-   "label": "gemma (7b)",
-   "size": "~4.7 GB",
-   "tier": "mittel",
-   "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1"
-  },
-  {
    "name": "codellama:7b",
    "label": "codellama (7b)",
    "size": "~4.7 GB",
@@ -406,6 +392,20 @@
    "size": "~47 GB",
    "tier": "groß",
    "description": "A large language model that can use text prompts to generate and discuss code."
+  },
+  {
+   "name": "gemma:2b",
+   "label": "gemma (2b)",
+   "size": "~1.3 GB",
+   "tier": "klein",
+   "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1"
+  },
+  {
+   "name": "gemma:7b",
+   "label": "gemma (7b)",
+   "size": "~4.7 GB",
+   "tier": "mittel",
+   "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1"
   },
   {
    "name": "qwen:0.5b",
@@ -527,13 +527,6 @@
    "description": "The most powerful vision-language model in the Qwen model family to date."
   },
   {
-   "name": "tinyllama:1.1b",
-   "label": "tinyllama (1.1b)",
-   "size": "~0.7 GB",
-   "tier": "klein",
-   "description": "The TinyLlama project is an open endeavor to train a compact 1.1B Llama model on 3 trillion tokens."
-  },
-  {
    "name": "qwen3.8:27b",
    "label": "qwen3.8 (27b)",
    "size": "~18 GB",
@@ -541,32 +534,11 @@
    "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks."
   },
   {
-   "name": "qwen2:0.5b",
-   "label": "qwen2 (0.5b)",
-   "size": "~0.3 GB",
+   "name": "tinyllama:1.1b",
+   "label": "tinyllama (1.1b)",
+   "size": "~0.7 GB",
    "tier": "klein",
-   "description": "Qwen2 is a new series of large language models from Alibaba group"
-  },
-  {
-   "name": "qwen2:1.5b",
-   "label": "qwen2 (1.5b)",
-   "size": "~1.0 GB",
-   "tier": "klein",
-   "description": "Qwen2 is a new series of large language models from Alibaba group"
-  },
-  {
-   "name": "qwen2:7b",
-   "label": "qwen2 (7b)",
-   "size": "~4.7 GB",
-   "tier": "mittel",
-   "description": "Qwen2 is a new series of large language models from Alibaba group"
-  },
-  {
-   "name": "qwen2:72b",
-   "label": "qwen2 (72b)",
-   "size": "~48 GB",
-   "tier": "groß",
-   "description": "Qwen2 is a new series of large language models from Alibaba group"
+   "description": "The TinyLlama project is an open endeavor to train a compact 1.1B Llama model on 3 trillion tokens."
   },
   {
    "name": "qwen2.5vl:3b",
@@ -595,6 +567,34 @@
    "size": "~48 GB",
    "tier": "groß",
    "description": "Flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL."
+  },
+  {
+   "name": "qwen2:0.5b",
+   "label": "qwen2 (0.5b)",
+   "size": "~0.3 GB",
+   "tier": "klein",
+   "description": "Qwen2 is a new series of large language models from Alibaba group"
+  },
+  {
+   "name": "qwen2:1.5b",
+   "label": "qwen2 (1.5b)",
+   "size": "~1.0 GB",
+   "tier": "klein",
+   "description": "Qwen2 is a new series of large language models from Alibaba group"
+  },
+  {
+   "name": "qwen2:7b",
+   "label": "qwen2 (7b)",
+   "size": "~4.7 GB",
+   "tier": "mittel",
+   "description": "Qwen2 is a new series of large language models from Alibaba group"
+  },
+  {
+   "name": "qwen2:72b",
+   "label": "qwen2 (72b)",
+   "size": "~48 GB",
+   "tier": "groß",
+   "description": "Qwen2 is a new series of large language models from Alibaba group"
   },
   {
    "name": "mistral-nemo:12b",
@@ -730,20 +730,6 @@
    "description": "A suite of text embedding models by Snowflake, optimized for performance."
   },
   {
-   "name": "mistral-small:22b",
-   "label": "mistral-small (22b)",
-   "size": "~15 GB",
-   "tier": "groß",
-   "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B."
-  },
-  {
-   "name": "mistral-small:24b",
-   "label": "mistral-small (24b)",
-   "size": "~16 GB",
-   "tier": "groß",
-   "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B."
-  },
-  {
    "name": "orca-mini:3b",
    "label": "orca-mini (3b)",
    "size": "~2.0 GB",
@@ -772,18 +758,18 @@
    "description": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware."
   },
   {
-   "name": "granite3.1-moe:1b",
-   "label": "granite3.1-moe (1b)",
-   "size": "~0.7 GB",
-   "tier": "klein",
-   "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage."
+   "name": "mistral-small:22b",
+   "label": "mistral-small (22b)",
+   "size": "~15 GB",
+   "tier": "groß",
+   "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B."
   },
   {
-   "name": "granite3.1-moe:3b",
-   "label": "granite3.1-moe (3b)",
-   "size": "~2.0 GB",
-   "tier": "klein",
-   "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage."
+   "name": "mistral-small:24b",
+   "label": "mistral-small (24b)",
+   "size": "~16 GB",
+   "tier": "groß",
+   "description": "Mistral Small 3 sets a new benchmark in the “small” Large Language Models category below 70B."
   },
   {
    "name": "starcoder2:3b",
@@ -805,6 +791,20 @@
    "size": "~10 GB",
    "tier": "groß",
    "description": "StarCoder2 is the next generation of transparently trained open code LLMs that comes in three sizes: 3B, 7B and 15B parameters."
+  },
+  {
+   "name": "granite3.1-moe:1b",
+   "label": "granite3.1-moe (1b)",
+   "size": "~0.7 GB",
+   "tier": "klein",
+   "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage."
+  },
+  {
+   "name": "granite3.1-moe:3b",
+   "label": "granite3.1-moe (3b)",
+   "size": "~2.0 GB",
+   "tier": "klein",
+   "description": "The IBM Granite 1B and 3B models are long-context mixture of experts (MoE) Granite models from IBM designed for low latency usage."
   },
   {
    "name": "nemotron-3-super:120b",
@@ -954,6 +954,34 @@
    "description": "moondream2 is a small vision language model designed to run efficiently on edge devices."
   },
   {
+   "name": "starcoder:1b",
+   "label": "starcoder (1b)",
+   "size": "~0.7 GB",
+   "tier": "klein",
+   "description": "StarCoder is a code generation model trained on 80+ programming languages."
+  },
+  {
+   "name": "starcoder:3b",
+   "label": "starcoder (3b)",
+   "size": "~2.0 GB",
+   "tier": "klein",
+   "description": "StarCoder is a code generation model trained on 80+ programming languages."
+  },
+  {
+   "name": "starcoder:7b",
+   "label": "starcoder (7b)",
+   "size": "~4.7 GB",
+   "tier": "mittel",
+   "description": "StarCoder is a code generation model trained on 80+ programming languages."
+  },
+  {
+   "name": "starcoder:15b",
+   "label": "starcoder (15b)",
+   "size": "~10 GB",
+   "tier": "groß",
+   "description": "StarCoder is a code generation model trained on 80+ programming languages."
+  },
+  {
    "name": "cogito:3b",
    "label": "cogito (3b)",
    "size": "~2.0 GB",
@@ -987,34 +1015,6 @@
    "size": "~47 GB",
    "tier": "groß",
    "description": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA"
-  },
-  {
-   "name": "starcoder:1b",
-   "label": "starcoder (1b)",
-   "size": "~0.7 GB",
-   "tier": "klein",
-   "description": "StarCoder is a code generation model trained on 80+ programming languages."
-  },
-  {
-   "name": "starcoder:3b",
-   "label": "starcoder (3b)",
-   "size": "~2.0 GB",
-   "tier": "klein",
-   "description": "StarCoder is a code generation model trained on 80+ programming languages."
-  },
-  {
-   "name": "starcoder:7b",
-   "label": "starcoder (7b)",
-   "size": "~4.7 GB",
-   "tier": "mittel",
-   "description": "StarCoder is a code generation model trained on 80+ programming languages."
-  },
-  {
-   "name": "starcoder:15b",
-   "label": "starcoder (15b)",
-   "size": "~10 GB",
-   "tier": "groß",
-   "description": "StarCoder is a code generation model trained on 80+ programming languages."
   },
   {
    "name": "wizardcoder:33b",
