@@ -457,13 +457,6 @@
    "description": "Qwen 1.5 is a series of large language models by Alibaba Cloud spanning from 0.5B to 110B parameters"
   },
   {
-   "name": "phi4:14b",
-   "label": "phi4 (14b)",
-   "size": "~9.4 GB",
-   "tier": "groß",
-   "description": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft."
-  },
-  {
    "name": "qwen3.6:27b",
    "label": "qwen3.6 (27b)",
    "size": "~18 GB",
@@ -476,6 +469,20 @@
    "size": "~23 GB",
    "tier": "groß",
    "description": "Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation than previous Qwen models."
+  },
+  {
+   "name": "phi4:14b",
+   "label": "phi4 (14b)",
+   "size": "~9.4 GB",
+   "tier": "groß",
+   "description": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft."
+  },
+  {
+   "name": "qwen3.8:27b",
+   "label": "qwen3.8 (27b)",
+   "size": "~18 GB",
+   "tier": "groß",
+   "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks."
   },
   {
    "name": "llama2:7b",
@@ -525,13 +532,6 @@
    "size": "~20 GB",
    "tier": "groß",
    "description": "The most powerful vision-language model in the Qwen model family to date."
-  },
-  {
-   "name": "qwen3.8:27b",
-   "label": "qwen3.8 (27b)",
-   "size": "~18 GB",
-   "tier": "groß",
-   "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks."
   },
   {
    "name": "tinyllama:1.1b",
@@ -933,6 +933,13 @@
    "description": "QwQ is the reasoning model of the Qwen series."
   },
   {
+   "name": "moondream:1.8b",
+   "label": "moondream (1.8b)",
+   "size": "~1.2 GB",
+   "tier": "klein",
+   "description": "moondream2 is a small vision language model designed to run efficiently on edge devices."
+  },
+  {
    "name": "dolphin-llama3:8b",
    "label": "dolphin-llama3 (8b)",
    "size": "~5.4 GB",
@@ -945,13 +952,6 @@
    "size": "~47 GB",
    "tier": "groß",
    "description": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3 that has a variety of instruction, conversational, and coding skills."
-  },
-  {
-   "name": "moondream:1.8b",
-   "label": "moondream (1.8b)",
-   "size": "~1.2 GB",
-   "tier": "klein",
-   "description": "moondream2 is a small vision language model designed to run efficiently on edge devices."
   },
   {
    "name": "starcoder:1b",
